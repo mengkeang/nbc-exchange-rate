@@ -24,7 +24,7 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh | iex"
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/mengkeang/nbc-exchange-rate.git
    cd nbc-exchange-rate
    ```
 
